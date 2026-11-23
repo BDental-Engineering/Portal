@@ -1,10 +1,10 @@
 [
     {
-        "token": "d30aa881-fa59-21da-8279-a1dd3175d715",
-        "userId": "1faf1b73-75ac-e143-ef26-b2ff8d435bf6",
+        "token": "9f64c886-a69f-bfb1-62b5-84a6a604c108",
+        "userId": "a9f47f3a-6bc0-b657-77b0-ce1fc677d649",
         "role": "admin",
         "customerId": null,
         "customerIds": [],
-        "expiresAt": "2026-11-22T05:01:47+00:00"
+        "expiresAt": "2026-11-23T17:44:24+00:00"
     }
 ]
