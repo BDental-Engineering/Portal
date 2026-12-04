@@ -270,7 +270,7 @@
         "sm8_material_uuid": "01a22dd1-9eae-7f6f-ab24-33572247c0bb",
         "in_stock_now": 0,
         "matched_in_sm8": true,
-        "match_method": "item_number_exact",
+        "match_method": "manual_override",
         "raw_message": "BDE-3098 x 6",
         "job_uuid": "",
         "sent_at": "2026-11-26 08:00:49",
