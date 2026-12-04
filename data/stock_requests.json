@@ -274,9 +274,9 @@
         "raw_message": "BDE-3098 x 6",
         "job_uuid": "",
         "sent_at": "2026-11-26 08:00:49",
-        "status": "pending",
+        "status": "ordered",
         "fulfilled_at": "",
         "fulfilled_by": "",
-        "notes": ""
+        "notes": "DW 04\/12\/26"
     }
 ]
