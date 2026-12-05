@@ -14,5 +14,13 @@
         "customerId": null,
         "customerIds": [],
         "expiresAt": "2026-12-05T21:19:23+00:00"
+    },
+    {
+        "token": "8b2e24a6-79ac-8356-217f-a4f3b3d9e489",
+        "userId": "a9f47f3a-6bc0-b657-77b0-ce1fc677d649",
+        "role": "admin",
+        "customerId": null,
+        "customerIds": [],
+        "expiresAt": "2026-12-05T22:38:46+00:00"
     }
 ]
